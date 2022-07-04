@@ -47,3 +47,7 @@ Mobile React|Alpha|0.1.0
 
 目前小程序已有两个模板，TDesign 智慧零售模板 和 TDesign 组件库模板。
 后续会持续开发新的行业模板，比如智慧文旅、地图等。
+
+## ♿️ 支持无障碍
+
+通过小程序官方提供的能力，快速支持无障碍访问，可以参考文章 [《小程序无障碍 使用更有爱》](https://mp.weixin.qq.com/s?__biz=MjM5NDAxMDg4MA==&mid=2650970902&idx=1&sn=5c3a7800eae6bc302b6a564045db28c2&chksm=bd7879798a0ff06f454fd9f95550d319d87bc9e2d5240e30c342f516911b3f1a2af35b52ee86&mpshare=1&scene=1&srcid=0420Vi4HzrfuNtlzLnxgOoab&sharer_sharetime=1650456207988&sharer_shareid=335646804e6ec3f49b02ce1981ec7494&version=4.0.3.70108&platform=mac#rd)
