@@ -1,7 +1,3 @@
-Welcome to the tdesign-miniprogram wiki!
-
-# TDesign Mobile
-
 后续 TDesign 移动端的规划都会统一拉齐来看。
 
 目前的进展：(截止2022.7.1）
