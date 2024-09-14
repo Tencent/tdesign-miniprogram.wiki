@@ -2,13 +2,13 @@
 
 后续 TDesign 移动端的规划都会统一拉齐来看。
 
-目前的进展：(截止2022.7.1）
+目前的进展：(截止2024.9.14）
 
 框架|版本状态|版本号
 --|--|--
-Miniprogram|Beta|0.14.0
-Mobile Vue|Beta|0.9.0
-Mobile React|Alpha|0.1.0
+Miniprogram|Stable|1.6.2
+Mobile Vue|Stable|1.4.2
+Mobile React|Alpha|0.6.1
 
 # 下步计划
 
